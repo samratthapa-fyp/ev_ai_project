@@ -1,0 +1,61 @@
+{
+  "trained_at": "2026-05-14T16:15:42.542331+00:00",
+  "dataset": "Electric_Vehicle_Population_Data.csv",
+  "sample_size": 80000,
+  "n_train": 56000,
+  "n_test": 24000,
+  "target_distribution": {
+    "BEV": 64130,
+    "PHEV": 15870
+  },
+  "models": {
+    "Majority baseline": {
+      "accuracy": 0.801625,
+      "precision_macro": 0.4008125,
+      "recall_macro": 0.5,
+      "f1_macro": 0.4449455352806494,
+      "cv_f1_macro_mean": null,
+      "cv_f1_macro_std": null
+    },
+    "Logistic Regression full features": {
+      "accuracy": 0.998375,
+      "precision_macro": 0.9959374999999999,
+      "recall_macro": 0.9989864338063309,
+      "f1_macro": 0.9974531671103666,
+      "cv_f1_macro_mean": null,
+      "cv_f1_macro_std": null
+    },
+    "Logistic Regression restricted features": {
+      "accuracy": 0.9767916666666666,
+      "precision_macro": 0.9508035942018297,
+      "recall_macro": 0.980466206714314,
+      "f1_macro": 0.9646933539747269,
+      "cv_f1_macro_mean": null,
+      "cv_f1_macro_std": null
+    },
+    "Logistic Regression proxy-reduced features": {
+      "accuracy": 0.616875,
+      "precision_macro": 0.562470164508223,
+      "recall_macro": 0.5947508921128197,
+      "f1_macro": 0.545852027827598,
+      "cv_f1_macro_mean": 0.5463648966395152,
+      "cv_f1_macro_std": 0.0029776961684622807
+    },
+    "Random Forest full features": {
+      "accuracy": 0.9962083333333334,
+      "precision_macro": 0.9906224237427865,
+      "recall_macro": 0.9976350122147721,
+      "f1_macro": 0.9940815290670999,
+      "cv_f1_macro_mean": null,
+      "cv_f1_macro_std": null
+    },
+    "PyTorch tabular neural network": {
+      "accuracy": 0.99825,
+      "precision_macro": 0.9957040132152095,
+      "recall_macro": 0.9988294360990182,
+      "f1_macro": 0.9972574723783665,
+      "cv_f1_macro_mean": null,
+      "cv_f1_macro_std": null
+    }
+  }
+}
